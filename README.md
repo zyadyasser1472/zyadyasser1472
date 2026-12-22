@@ -58,6 +58,7 @@
 
 | Project | Description | Links |
 |---|---|---|
+| **Beamory** | Full-stack store for projection-lens jewelry, with a 3D WebGL necklace hero and an admin panel · Next.js, TypeScript, three.js · Node, Express, MongoDB | [Frontend](https://github.com/zyadyasser1472/beamory-frontend) · [Backend](https://github.com/zyadyasser1472/beamory-backend) |
 | **Portfolio** | My personal portfolio · Next.js, TypeScript, Tailwind | [Live](https://zyadyasser1472.github.io/zyad-yasser-portfolio/) |
 | **mealify** | Restaurants website · HTML, CSS | [Live](https://zyadyasser1472.github.io/mealify/) |
 | **Weather** | Weather forecast app · HTML, CSS, JavaScript | [Live](https://zyadyasser1472.github.io/Weather/) |
